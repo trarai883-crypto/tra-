@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "pvpclient",
+  "version": "1.0.0",
+  "name": "PvP Client",
+  "environment": "client",
+  "entrypoints": { "client": ["pvp.PvpClient"] },
+  "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
